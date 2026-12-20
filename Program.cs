@@ -149,7 +149,7 @@ public class Program
         int hour = 60;
         double secod=(double)tme/hour;
         Console.WriteLine(secod);
-
+        con
     }
 
 }
