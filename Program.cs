@@ -91,12 +91,25 @@ public class Program
         //Console.WriteLine(a * b * c / c);
         // Console.WriteLine(a * b * c);
 
-        Console.WriteLine("Введи первое число ");
+        // Console.WriteLine("Введи первое число ");
+        //  string input = Console.ReadLine();
+        // int number=Convert.ToInt32(input);
+        //  Console.WriteLine("Введи второе число ");
+        //  string red= Console.ReadLine();
+        // int first = Convert.ToInt32(input);
+
+
+        //домашняя работа//
+       /* Console.WriteLine("Введите свой возраст ");
         string input = Console.ReadLine();
-      int number=Convert.ToInt32(input);
-        Console.WriteLine("Введи второе число ");
-        string red= Console.ReadLine();
-        int first = Convert.ToInt32(input);
+       int number = Convert.ToInt32(input);
+       Console.WriteLine("Вы несовершеннолетний меньше 18 ");
+        string m = Console.ReadLine();
+        Console.WriteLine("Вы совершеннолетний  больше 18 ");
+        string v= Console.ReadLine();*/
+
+
+
 
 
 
@@ -104,4 +117,5 @@ public class Program
 
 
     }
+
 }
