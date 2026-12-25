@@ -135,7 +135,7 @@ public class Program
          double sqare = Dlenght*Dwidht;
          double perimetr = 2*(Dlenght + Dwidht);
          Console.WriteLine("Площадь:"+sqare+" Периметр:"+perimetr);
-         */
+         
 
         //Задание №3
         Console.WriteLine("Выполнено домашнее задание ");
@@ -149,7 +149,38 @@ public class Program
         int hour = 60;
         double secod=(double)tme/hour;
         Console.WriteLine(secod);
-        con
+
+
+
+        //ДОМАШКА/*/
+        //1//
+
+        for(int i =0; i < 8   ; i++)
+        {
+            Console.WriteLine(i + "have a good day");
+        }
+        //2//
+        for (int i = 5; i > 0; i--)
+        {
+            Console.WriteLine(i + " good day");
+        }
+        //3//
+        Console.WriteLine("Пользователь вводит число");
+        string vallue = Console.ReadLine();
+        int N = Convert.ToInt32(vallue);
+        int cost = 0;
+        for (int i = 1; i <= N; i++)
+        {
+            Console.WriteLine("");
+            cost = cost + i;
+        }
+        Console.WriteLine("сумма"+cost);
+       
+
+
+
+
+
     }
 
 }
